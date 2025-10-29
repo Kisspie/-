@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>배드민턴 대진표 생성기</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Noto Sans KR',sans-serif;color:#111}
+    body{margin:0;padding:20px;background:#f7fafc}
+    .container{max-width:1100px;margin:0 auto;background:#fff;padding:20px;border-radius:12px;box-shadow:0 6px 24px rgba(15,23,42,0.06)}
+    h1{margin-top:0;font-size:22px}
+    form.row{display:flex;gap:8px;flex-wrap:wrap}
+    input,select,button{padding:8px;border-radius:8px;border:1px solid #d1d5db}
+    table{width:100%;border-collapse:collapse;margin-top:12px}
+    th,td{padding:8px;border-bottom:1px solid #e6eef5;text-align:left}
+    .players{max-height:240px;overflow:auto;margin-top:8px;border:1px dashed #e2e8f0;padding:8px;border-radius:8px}
+    .controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .court-grid{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+    .court{padding:8px;border-radius:8px;border:1px solid #cbd5e1;min-width:120px}
+    .occupied{background:#fee2e2;border-color:#fca5a5}
+    .match{padding:8px;border-radius:8px;border:1px solid #cfe8d9;background:#f0fdf4;margin-bottom:8px}
+    .leftovers{background:#fff3cd;border:1px solid #ffeeba;padding:8px;border-radius:8px}
+    .small{font-size:13px;color:#475569}
+    .danger{color:#b91c1c}
+    .success{color:#065f46}
+    .muted{color:#64748b}
+    .flex{display:flex;gap:8px;align-items:center}
+    .stretch{flex:1}
+    pre{background:#0f172a;color:#f8fafc;padding:12px;border-radius:8px;overflow:auto}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>배드민턴 대진표 생성기</h1>
+    <p class="small">설명: 선수(최대 40명)를 등록해 조별/전체 무작위로 2:2 복식 대진표를 생성합니다.</p>
+  </div>
+</body>
+</html>
